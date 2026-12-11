@@ -1,0 +1,31 @@
+<article class="wrap property">
+  <p><a href="../../#collection">Back to all properties</a></p>
+  <div class="property-grid">
+    <div>
+      <div class="window"><div class="glass">{{main_photo}}</div><span class="seal">{{seal}}</span></div>
+      <div class="thumbs">{{thumbs}}</div>
+    </div>
+    <div>
+      <h1>{{name}}</h1>
+      <p class="price big">{{price}}</p>
+      <dl class="facts">
+        <dt>Offered</dt><dd>{{offer}}</dd>
+        <dt>Furnishing</dt><dd>{{furnish}}</dd>
+        <dt>Location</dt><dd>{{location}}<br><a href="https://www.google.com/maps/search/?api=1&amp;query={{map}}" target="_blank" rel="noopener noreferrer">View area on map</a></dd>
+      </dl>
+      <div class="prose">{{description}}</div>
+      <aside class="enquire">
+        <h2>Arrange a viewing</h2>
+        <p><a href="tel:{{tel}}">{{phone}}</a></p>
+        <p><a href="mailto:{{email}}?subject={{subject}}">{{email}}</a></p>
+        <p><a class="btn solid" href="https://wa.me/{{wa}}?text={{subject}}" target="_blank" rel="noopener noreferrer">Message on WhatsApp</a></p>
+      </aside>
+    </div>
+  </div>
+</article>
+<dialog class="lightbox" aria-label="Photo viewer">
+  <img alt="">
+  <button data-step="-1" aria-label="Previous photo">&#8249;</button>
+  <button data-step="1" aria-label="Next photo">&#8250;</button>
+  <button class="close">Close</button>
+</dialog>

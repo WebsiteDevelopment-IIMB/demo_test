@@ -1,0 +1,68 @@
+<div class="gates" aria-hidden="true"><div></div><div></div><span>{{initials}}</span></div>
+
+<section class="hero">
+  <div class="hero-copy">
+    <h1 class="brand"><span class="gold" data-text="{{brand}}">{{brand}}</span></h1>
+    <p class="tagline">{{tagline}}</p>
+    <p class="lede">Homes for sale and rent, chosen with care and handled from first viewing to final key.</p>
+    <p><a class="btn solid" href="#collection">See our properties</a> <a class="btn" href="#contact">Talk to us</a></p>
+  </div>
+  {{castle}}
+</section>
+
+<section class="wrap" id="promise">
+  <h2>Your dream home, found honestly</h2>
+  <p class="intro">A home is one of life's biggest decisions. We keep it clear, calm and fair.</p>
+  <div class="pillars">
+    <div><h3>Reliability</h3><p>We keep appointments, return calls and follow through.</p></div>
+    <div><h3>Trust</h3><p>Advice that puts your interest first, even if that means waiting for the right home.</p></div>
+    <div><h3>Transparency</h3><p>Fees, paperwork and known drawbacks are explained before you commit.</p></div>
+    <div><h3>Good deals</h3><p>We compare the local market and negotiate firmly for you.</p></div>
+  </div>
+</section>
+
+<section class="wrap" id="collection">
+  <h2>Properties available now</h2>
+  <div class="filters">
+    <button data-filter="all" aria-pressed="true">All</button>
+    <button data-filter="sale" aria-pressed="false">For sale</button>
+    <button data-filter="rent" aria-pressed="false">For rent</button>
+    <input type="search" id="q" placeholder="Search area or name" aria-label="Search area or name">
+    <select id="furnish" aria-label="Furnishing">
+      <option value="">Any furnishing</option>
+      <option value="furnished">Furnished</option>
+      <option value="semi">Semi-furnished</option>
+      <option value="unfurnished">Unfurnished</option>
+    </select>
+    <select id="sort" aria-label="Sort order">
+      <option value="new">Newest first</option>
+      <option value="low">Price: low to high</option>
+      <option value="high">Price: high to low</option>
+    </select>
+  </div>
+  <div class="grid" id="grid">{{cards}}</div>
+  <p class="center" id="empty" {{empty}}>Nothing to show here right now. Call <strong>{{phone}}</strong> and tell us what you need.</p>
+</section>
+
+<section class="wrap" id="journey">
+  <h2>From first search to your keys</h2>
+  <ol class="journey">
+    <li><h3>Consultation</h3><p>We learn your budget, areas, timing and must-haves.</p></li>
+    <li><h3>Curated viewings</h3><p>You visit a short list that fits, not everything on the market.</p></li>
+    <li><h3>Negotiation</h3><p>We agree price and terms and put them in writing.</p></li>
+    <li><h3>Paperwork</h3><p>We coordinate agreements and registration with your lawyer and bank.</p></li>
+    <li><h3>Keys and move-in</h3><p>We check the handover with you and stay reachable afterwards.</p></li>
+  </ol>
+  <p class="intro">Selling or letting your own property? We price it, present it, show it and see the deal through.</p>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Speak with us directly</h2>
+  <p class="intro">No forms and no waiting. Call, message or write.</p>
+  <ul class="reach">
+    <li><span>Phone</span><a href="tel:{{tel}}">{{phone}}</a><button data-copy="{{phone}}">Copy</button></li>
+    <li><span>WhatsApp</span><a href="https://wa.me/{{wa}}" target="_blank" rel="noopener noreferrer">{{whatsapp}}</a><button data-copy="{{whatsapp}}">Copy</button></li>
+    <li><span>Email</span><a href="mailto:{{email}}">{{email}}</a><button data-copy="{{email}}">Copy</button></li>
+  </ul>
+  <p>{{address}}<br>{{hours}}</p>
+</section>

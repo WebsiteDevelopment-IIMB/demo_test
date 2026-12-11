@@ -1,0 +1,10 @@
+Make one folder per property, e.g. 002-lakeview-flat (higher number shows first).
+
+title.txt        3 BHK Lakeview Flat
+price.txt        ₹ 1.85 Cr            (rent example: ₹ 45,000 / month)
+listing.txt      Sale                 (or Rent)
+furnish.txt      Semi-furnished       (Furnished / Semi-furnished / Unfurnished)
+location.txt     Locality, City
+description.txt  Blank line = new paragraph. Lines starting with - become bullets.
+status.txt       OPTIONAL: Sold, Rented, Reserved or Hidden
+photos           JPG, PNG, WEBP, GIF, AVIF. A file named cover.jpg shows first.

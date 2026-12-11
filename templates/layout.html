@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#070504">
+  <title>{{title}}</title>
+  <meta name="description" content="{{meta}}">
+  {{social}}
+  <link rel="icon" href="{{root}}favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;0,800;1,400&display=swap">
+  <link rel="stylesheet" href="{{root}}static/style.css">
+  <script src="{{root}}static/early.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo gold" href="{{root}}">{{brand}}</a>
+    <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="{{root}}#collection">Properties</a>
+      <a href="{{root}}#promise">Why us</a>
+      <a href="{{root}}#journey">Services</a>
+      <a href="{{root}}#contact">Contact</a>
+      <a class="call" href="tel:{{tel}}">{{phone}}</a>
+    </nav>
+  </header>
+  <main>{{content}}</main>
+  <footer>
+    <p class="logo gold">{{brand}}</p>
+    <p><strong>{{phone}}</strong><br><strong>{{email}}</strong></p>
+    <p>{{address}}</p>
+    <p>{{registration}}</p>
+    <p>&copy; {{year}} {{brand}}. Prices and availability can change, so please confirm with us.</p>
+  </footer>
+  <script src="{{root}}static/main.js"></script>
+</body>
+</html>
